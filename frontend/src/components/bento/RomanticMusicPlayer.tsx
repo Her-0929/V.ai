@@ -64,7 +64,7 @@ export function RomanticMusicPlayer() {
             ? 'bg-blue-600 text-white shadow-blue-500/30 ring-2 ring-blue-400'
             : 'bg-white/90 dark:bg-slate-900/90 text-blue-900 dark:text-blue-100 border border-blue-200 dark:border-blue-900/60 hover:bg-white dark:hover:bg-slate-800'
         }`}
-        title={isPlaying ? 'Pause Romantic Music' : 'Play Romantic Background Music'}
+        title={isPlaying ? 'Pause Music' : 'Play Background Music'}
       >
         <div className="flex items-center gap-2">
           {isPlaying ? (
@@ -72,7 +72,7 @@ export function RomanticMusicPlayer() {
               <Disc className="w-4 h-4 animate-spin text-blue-200" />
               <div className="flex flex-col text-left">
                 <span className="flex items-center gap-1 font-bold">
-                  <span>Romantic Piano BGM</span>
+                  <span>Playing Music</span>
                   <Heart className="w-3 h-3 fill-current text-blue-200 animate-ping" />
                 </span>
                 <span className="text-[9px] text-blue-100 font-normal">
@@ -83,7 +83,7 @@ export function RomanticMusicPlayer() {
           ) : (
             <>
               <Music className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-              <span>Play Romantic BGM 🎵</span>
+              <span>Play Music 🎵</span>
             </>
           )}
         </div>

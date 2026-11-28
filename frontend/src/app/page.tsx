@@ -87,7 +87,6 @@ export default function CozyBentoShowcasePage() {
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="px-3.5 py-1 rounded-full bg-blue-600/90 backdrop-blur-md text-white text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 shadow-md border border-blue-400/30">
                   <Heart className="w-3.5 h-3.5 fill-current text-blue-200" />
-                  <span>Happy Birthday, My Queen 💙</span>
                 </span>
                 <span className="px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-white/95 text-xs font-medium border border-white/20">
                   November 29th &bull; Her Day
@@ -97,23 +96,19 @@ export default function CozyBentoShowcasePage() {
               <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight drop-shadow-md">
                 Happy Birthday MISS ✨
               </h1>
-
-              <p className="font-serif italic text-sm sm:text-base text-blue-100/95 leading-relaxed drop-shadow-xs max-w-xl">
-                &ldquo;From that quiet bus stop on 14-04-2017 to every road trip, laughter, and temple walk... You will always be the most precious part of my life.&rdquo;
-              </p>
             </div>
 
             {/* Quick Dedication Capsule Badge */}
             <div className="p-4 rounded-3xl bg-blue-900/40 backdrop-blur-xl border border-blue-400/20 text-white shrink-0 shadow-lg space-y-1">
               <div className="text-[11px] uppercase tracking-wider text-blue-300 font-bold">
-                Dedication Note
+                
               </div>
               <div className="text-sm font-serif font-bold text-blue-50">
-                &ldquo;Better doesn&apos;t exist for me.&rdquo;
+                &ldquo; It was you from first glance, and always will be.&rdquo;
               </div>
-              <div className="text-[11px] text-blue-200/80">
+              {/* <div className="text-[11px] text-blue-200/80">
                 It was you from first glance, and always will be.
-              </div>
+              </div> */}
             </div>
           </div>
         </section>
