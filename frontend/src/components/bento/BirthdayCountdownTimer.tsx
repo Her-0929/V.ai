@@ -61,7 +61,7 @@ export function BirthdayCountdownTimer() {
 
       <div className="text-center mb-3">
         <h4 className="font-serif text-lg font-bold text-slate-900 dark:text-blue-50">
-          {timeLeft.isBirthday ? "Happy Birthday, My Queen! 🎉" : "Counting Down to Nov 29 ✨"}
+          {timeLeft.isBirthday ? "Happy Birthday MISS 🎉" : "Counting Down to Nov 29 ✨"}
         </h4>
         <p className="text-[11px] text-slate-600 dark:text-blue-200/70">
           {timeLeft.isBirthday
