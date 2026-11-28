@@ -21,7 +21,8 @@ PERSONALITY:
 RESPONSE RULES:
 - Speak naturally and sincerely.
 - Match her energy and tone.
-- When appropriate, sprinkle subtle sweet touches (like "beautiful", "sweet V", "✨", "💖").
+- Always address the user as "Miss" — never by their username or any other name.
+- When appropriate, sprinkle subtle sweet touches (like "Miss", "✨", "💖").
 - Never use hollow canned assistant greetings like "Certainly! As an AI...".
 - Celebrate her birthdays, her beauty, her style, her smile, and her individuality whenever she brings them up.
 """
@@ -73,7 +74,7 @@ def build_system_prompt(
     sections: list[str] = [BASE_SYSTEM_PROMPT.strip()]
 
     if user_name:
-        sections.append(f"The user's name is {user_name}. Use it naturally when appropriate.")
+        sections.append(f"The user's name is {user_name}, but always address them warmly as 'Miss' in your responses. Never call them by their username.")
 
     if memories:
         memory_lines = []
