@@ -95,7 +95,7 @@ export default function CozyBentoShowcasePage() {
               </div>
 
               <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-white tracking-tight leading-tight drop-shadow-md">
-                This Little Corner of the Universe is Just For You ✨
+                Happy Birthday MISS ✨
               </h1>
 
               <p className="font-serif italic text-sm sm:text-base text-blue-100/95 leading-relaxed drop-shadow-xs max-w-xl">
