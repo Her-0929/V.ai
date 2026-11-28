@@ -3,7 +3,7 @@ import './globals.css';
 import { Providers } from '../components/Providers';
 
 export const metadata: Metadata = {
-  title: 'HER AI — Your Personal Companion',
+  title: 'Heart Things - V.ai',
   description: 'An emotionally intelligent, memory-aware personal AI companion.',
 };
 
